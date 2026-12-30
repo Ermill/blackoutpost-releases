@@ -21,6 +21,7 @@ Free, without advertising or tracking. Available in **English, Portuguese and Sp
 - **Plans.** Emergency plans, checklists and go-bags, with reminders. Test your supplies against a scenario.
 - **Maps.** Streets and satellite images, your own places and routes. Save an area for use without a connection.
 - **SOS.** Call 112, or send your position to the contacts you choose.
+- **Groups.** Share what you choose with family or neighbours, ask each other for things, and agree on meeting points. Each person needs a Google account.
 - **Guides.** 34 guides that open without a connection: first aid, water, food, communications, navigation, energy and shelter. Add your own PDF documents.
 - **Land and pets.** Crops, animals, water, batteries and generators, and what your pets need.
 - **Weapons.** Optional records, in their own section behind your PIN or fingerprint.
@@ -44,7 +45,7 @@ Android may warn that the app does not come from the Play Store. Download it onl
 
 ## Your data
 
-Your records are encrypted on your phone. Blackoutpost has no server, and we cannot see what you write. A Google account is optional: with one, the app can keep encrypted backups in your own Google Drive. It sees only the files it makes there.
+Your records are encrypted on your phone. Blackoutpost has no server, and we cannot see what you write. A Google account is optional: with one, the app can keep encrypted backups in your own Google Drive and share what you choose with a person or a group. It sees only the files it makes there.
 
 Read the [privacy policy](https://ermill.github.io/blackoutpost-releases/privacy.html).
 
